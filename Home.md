@@ -7,7 +7,7 @@
 * Juliana Rodríguez
 
 
-**Descripción **
+**Descripción**
 Perezoso con un sensor de rayos ultravioleta en su cabeza; según el índice de radiación UV medido por el sensor encenderá los leds que se encuentran en su pecho.
 
 ***
