@@ -19,7 +19,7 @@ Perezoso con un sensor de rayos ultravioleta en su cabeza; según el índice de 
 
 Mitigar el desarrollo de enfermedades no transmisibles causadas por la sobreexposición a la radiación ultravioleta (UV), especialmente el cáncer de piel, aplicando conocimientos de la ingeniería electrónica.
 
-### **4. Objetivos Específicos**
+### **A. Objetivos Específicos**
 
 ***
 
@@ -32,13 +32,13 @@ recomendaciones personalizadas y acceder a información educativa sobre prevenci
 *Prototipar la solución tecnológica mediante pruebas experimentales, determinando la eficacia del dispositivo en la emisión de alertas que permitan a los usuarios adoptar comportamientos preventivos para mitigar el impacto de la exposición solar en la salud pública. 
 * Validar la precisión y fiabilidad del dispositivo en diferentes condiciones ambientales (altitud, nubosidad, horarios) mediante pruebas comparativas on equipos certificados y estándares internacionales de medición UV
 
-## **5. Alcance**
+## **4. Alcance**
 
 ***
 
 TBA
 
-## **6. Resultados**
+## **5. Resultados**
 
 ***
 
