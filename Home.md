@@ -25,6 +25,7 @@ recomendaciones personalizadas y acceder a información educativa sobre prevenci
 * Implementar un sistema de estimación de tiempo seguro de exposición, basado en parámetros individuales (Fototipo cutáneo, antecedentes de cáncer de piel) y condiciones geográficas (proximidad al ecuador, altitud), vinculado a una aplicación móvil con recomendaciones preventivas (Skin Cancer Foundation, 2025; IDEAM, 2017). 
 *Prototipar la solución tecnológica mediante pruebas experimentales, determinando la eficacia del dispositivo en la emisión de alertas que permitan a los usuarios adoptar comportamientos preventivos para mitigar el impacto de la exposición solar en la salud pública. 
 * Validar la precisión y fiabilidad del dispositivo en diferentes condiciones ambientales (altitud, nubosidad, horarios) mediante pruebas comparativas on equipos certificados y estándares internacionales de medición UV
+
 **Alcance**
 
 ***
