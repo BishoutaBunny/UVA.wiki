@@ -1,25 +1,25 @@
 # **Prevención del Cáncer de Piel por Radiación UV (UVA)**
 
-## **Integrantes**
+## **1. Integrantes**
 * David Mahecha
 * Miguel Ordoñez
 * Daniela Marín
 * Juliana Rodríguez
 
 
-## **Descripción**
+## **2. Descripción**
 
 ***
 
 Perezoso con un sensor de rayos ultravioleta en su cabeza; según el índice de radiación UV medido por el sensor encenderá los leds que se encuentran en su pecho.
 
-## **Objetivos**
+## **3. Objetivos**
 
 ***
 
 Mitigar el desarrollo de enfermedades no transmisibles causadas por la sobreexposición a la radiación ultravioleta (UV), especialmente el cáncer de piel, aplicando conocimientos de la ingeniería electrónica.
 
-### **Objetivos Específicos**
+### **4. Objetivos Específicos**
 
 ***
 
@@ -32,13 +32,13 @@ recomendaciones personalizadas y acceder a información educativa sobre prevenci
 *Prototipar la solución tecnológica mediante pruebas experimentales, determinando la eficacia del dispositivo en la emisión de alertas que permitan a los usuarios adoptar comportamientos preventivos para mitigar el impacto de la exposición solar en la salud pública. 
 * Validar la precisión y fiabilidad del dispositivo en diferentes condiciones ambientales (altitud, nubosidad, horarios) mediante pruebas comparativas on equipos certificados y estándares internacionales de medición UV
 
-## **Alcance**
+## **5. Alcance**
 
 ***
 
 TBA
 
-## **Resultados**
+## **6. Resultados**
 
 ***
 
